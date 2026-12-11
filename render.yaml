@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: long-tail-agent
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python3 main.py
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: COINGECKO_API_KEY
+        sync: false
+      - key: COINGECKO_KEY_TYPE
+        value: pro
+      - key: MONITOR_INTERVAL_SECONDS
+        value: "900"
