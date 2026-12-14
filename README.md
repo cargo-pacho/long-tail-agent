@@ -1,5 +1,7 @@
 # Long-Tail Agent 🤖
 
+**▶ Live bot:** [@LongTailAgentBot](https://t.me/LongTailAgentBot) · https://long-tail-agent.onrender.com (free tier, first load may take 30-60s to wake)
+
 An autonomous Telegram agent that monitors new + trending Solana long-tail
 pools on **CoinGecko onchain data**, scores them with published rules,
 applies risk gates, and only interrupts you when a pool is worth it —
